@@ -1,10 +1,32 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{title}}</title>
     <link rel='stylesheet' href='/stylesheets/style.css' />
   </head>
   <body>
-    {{{body}}}
+    <div class="container">
+      <header>
+        <div>
+          <h1>{{title}}</h1>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span id="themeIcon">🌙</span>
+          <span id="themeText">Dark Mode</span>
+        </button>
+      </header>
+
+      <main>
+        {{{body}}}
+      </main>
+
+      <footer>
+        <p>&copy; 2025 Express App | Built with Express.js & Node.js</p>
+      </footer>
+    </div>
+
+    <script src='/javascripts/theme.js'></script>
   </body>
 </html>
